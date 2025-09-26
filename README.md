@@ -1,3 +1,3 @@
 # another_dummy_file
 <br>
-This is a practice REPO. 
+This is a practice repo. 
